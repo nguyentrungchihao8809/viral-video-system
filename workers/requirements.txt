@@ -1,0 +1,8 @@
+celery==5.3.6
+redis==5.0.1
+psycopg2-binary==2.9.9
+sqlalchemy==2.0.25
+opencv-python-headless==4.9.0.80
+pydantic-settings==2.1.0
+python-dotenv==1.0.0
+# Lưu ý: Các thư viện AI như Whisper, YOLO sẽ được thêm ở Giai đoạn 2
